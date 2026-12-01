@@ -25,6 +25,9 @@
 //                         loading, na = no 3D views (illustration version)
 //   load_s                longest loading time of those 3D views, in seconds
 //                         (one decimal; empty if none has loaded)
+//   webgl                 1 = the browser can draw 3D (WebGL), 0 = it cannot
+//                         (hardware acceleration off, remote desktop, old
+//                         driver): every 3D view then shows a notice instead
 //   reduced_motion        1 = the system asks for reduced motion, so the
 //                         flow animations and arrows stand still
 //   device, vw            mobile / tablet / desktop and the window width in
@@ -55,6 +58,17 @@ function infoName(element) {
         .normalize('NFKD').replace(/[̀-ͯ]/g, '')
         .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
         .slice(0, 30) || 'info';
+}
+
+function webglAvailable() {
+    try {
+        const canvas = document.createElement('canvas');
+        const context = canvas.getContext('webgl2') || canvas.getContext('webgl');
+        context?.getExtension('WEBGL_lose_context')?.loseContext();
+        return Boolean(context);
+    } catch {
+        return false;
+    }
 }
 
 function deviceType(width) {
@@ -102,6 +116,7 @@ export function initStudyMetrics(story, root = document) {
         try { sessionStorage.setItem(storageKey, JSON.stringify(data)); } catch { /* storage blocked */ }
     };
     const width = window.innerWidth;
+    const webgl = webglAvailable();
     const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
     // Dwell time: milliseconds per metric and per section, added up on every tick.
@@ -205,6 +220,7 @@ export function initStudyMetrics(story, root = document) {
             params.drag_s = String(Math.round(data.dragMs / 1000));
             params.popups = Object.entries(data.opens).map(([name, count]) => `${name}:${count}`).join(',');
             Object.assign(params, modelParams(sections));
+            params.webgl = webgl ? '1' : '0';
             params.reduced_motion = reducedMotion ? '1' : '0';
             params.device = deviceType(width);
             params.vw = String(width);

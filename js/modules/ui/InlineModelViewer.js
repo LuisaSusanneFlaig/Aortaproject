@@ -76,11 +76,16 @@ class InlineModelViewer {
         this.camera = new THREE.PerspectiveCamera(38, 1, 0.01, 10000);
         const isLocalHost = ['localhost', '127.0.0.1'].includes(window.location.hostname);
         const isPathlineModel = modelUrl.includes('_lines_anim.glb');
-        this.renderer = new THREE.WebGLRenderer({
-            antialias: modelMode !== 'flow' || isLocalHost || isPathlineModel,
-            alpha: true,
-            powerPreference: 'high-performance'
-        });
+        try {
+            this.renderer = new THREE.WebGLRenderer({
+                antialias: modelMode !== 'flow' || isLocalHost || isPathlineModel,
+                alpha: true,
+                powerPreference: 'high-performance'
+            });
+        } catch (error) {
+            this.showWebglError(error);
+            return;
+        }
         const pixelRatioLimit = window.innerWidth <= 820 ? 1.25 : 1.5;
         this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, pixelRatioLimit));
         this.renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -140,6 +145,23 @@ class InlineModelViewer {
             this.loadFailed = true;
             console.error('[InlineModelViewer] Model could not be loaded', modelUrl, error);
         }
+    }
+
+    // No WebGL (switched off or blocked, e.g. hardware acceleration off in the
+    // browser settings, remote desktop or an old graphics driver): explain
+    // instead of an empty box. Counted as a failed view in the study data.
+    showWebglError(error) {
+        this.loadFailed = true;
+        this.loadEndedAt = performance.now();
+        this.container.classList.add('has-error');
+        let message = this.container.querySelector('.inline-model-error');
+        if (!message) {
+            message = document.createElement('span');
+            message.className = 'inline-model-error';
+            this.container.append(message);
+        }
+        message.textContent = '3D view unavailable: WebGL is switched off in this browser. Turn on hardware acceleration in the browser settings and restart it, or use another browser.';
+        console.warn('[InlineModelViewer] WebGL unavailable', error);
     }
 
     async loadModel(modelUrl) {

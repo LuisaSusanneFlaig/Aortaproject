@@ -4621,7 +4621,20 @@ body[data-story-version] .flow-research-section .flow-healthy-illustration video
 }
 
 .inline-model-viewer.has-error .inline-model-error {
-    display: block;
+    display: flex;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    color: var(--color-text);
+    font-size: 0.85rem;
+    line-height: 1.4;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: break-word;
 }
 
 body[data-story-version] .flow-research-section .model-placeholder figcaption {
