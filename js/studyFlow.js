@@ -4,7 +4,7 @@
 //   base   consent and pre-questions; randomizes the story order and the view
 //   qnr2   questions after the aneurysm story (Alex)
 //   qnr3   questions after the dissection story (Miriam)
-//   qnr4   final questions, debrief, Prolific completion
+//   qnr4   final questions (clip preference), debrief, Bilendi completion
 //
 // Study flow (no dashboard, no free story choice). Story and view are never
 // named in a URL; an opaque condition code stands for both
@@ -15,17 +15,18 @@
 //   story 1      -> qnr2|qnr3 ?token=T&order=O&shown=<code>&next=<code>&<usage data>
 //   qnr2|qnr3    -> story.html?token=T&order=O&c=<next>          (after story 1)
 //   story 2      -> the other of qnr2|qnr3 (same parameters)
-//   qnr2|qnr3    -> ending.html?token=T&order=O&c=<next>         (after story 2)
-//   ending       -> qnr4 ?token=T&order=O&shown=<code>
-//   qnr4         -> Prolific completion
-// T = SoSci caseToken() of the base case (never the Prolific ID); the four
+//   qnr2|qnr3    -> qnr4 ?token=T&order=O                         (after story 2)
+//   qnr4         -> Bilendi completion
+// The SoSci questionnaires link to each other themselves; ending.html is
+// not part of the study (it stays for the public site and the dev panel,
+// where its button leads to qnr4 via sosciFinalUrl()).
+// T = SoSci caseToken() of the base case (never the panel ID); the four
 // datasets are merged by it. O = 1 (Alex first) or 2 (Miriam first); the app
 // only passes it on.
 //   shown  code of the story and view this page actually rendered, so a lost
 //          or wrong code shows up in the data
 //   next   code of the other story in the same view: SoSci links to it
 //          unchanged, so the view cannot change between story 1 and story 2
-//          (the ending accepts any code of the view)
 // Usage data after a story: js/modules/studyMetrics.js. No parameter name
 // may be one SoSci uses itself (q, i, r, s, act, ref, rnd, pretest,
 // password, info: ?info= opens SoSci's project info page instead of the
@@ -38,7 +39,7 @@ import { getFlowView } from './modules/flowView.js';
 import { conditionCode, drawTestCondition, firstStory, isStudyMode, isTestToken, studyCondition } from './studyConditions.js';
 
 export const SOSCI_BASE = 'https://befragungen.ovgu.de/TheAortaProject/';
-// Questionnaire after each story; qnr4 after the ending.
+// Questionnaire after each story; qnr4 is linked from SoSci (and from ending.html outside the study).
 const SOSCI_QUESTIONNAIRES = { aneurysm: 'qnr2', dissection: 'qnr3' };
 const SOSCI_FINAL = 'qnr4';
 
