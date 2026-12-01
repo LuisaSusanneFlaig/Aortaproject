@@ -1,0 +1,75 @@
+{
+  "story": "miriam",
+  "step": "s11",
+  "source": "https://luisasusanneflaig.github.io/Aortaproject",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "rounds": 2,
+  "roundSeconds": 5,
+  "frames": 300,
+  "clips": {
+    "lines": {
+      "file": "study-clips\\miriam_lines.mp4",
+      "bytes": 292977,
+      "loopDifference": 0,
+      "model": "assets/models/flow/TBAD_pathlines_2cycles.glb",
+      "storyViewerSize": [
+        346,
+        630
+      ],
+      "background": "rgb(9, 9, 9)",
+      "antialias": false,
+      "camera": {
+        "position": [
+          0.16253,
+          0.04731,
+          0.31946
+        ],
+        "target": [
+          -0.0007,
+          0.02479,
+          -0.00138
+        ],
+        "fov": 38,
+        "near": 0.01,
+        "far": 6.62215
+      },
+      "rotationY": -1.5708,
+      "framingScale": 0.85,
+      "speed": 0.5,
+      "loopSeconds": 2.5
+    },
+    "particles": {
+      "file": "study-clips\\miriam_particles.mp4",
+      "bytes": 1229471,
+      "loopDifference": 0,
+      "model": "assets/models/flow/TBAD_pulsed_particles_2cycles.glb",
+      "storyViewerSize": [
+        346,
+        630
+      ],
+      "background": "rgb(9, 9, 9)",
+      "antialias": false,
+      "camera": {
+        "position": [
+          0.16253,
+          0.04731,
+          0.31946
+        ],
+        "target": [
+          -0.0007,
+          0.02479,
+          -0.00138
+        ],
+        "fov": 38,
+        "near": 0.01,
+        "far": 6.62215
+      },
+      "rotationY": -1.5708,
+      "framingScale": 0.85,
+      "speed": 0.5,
+      "loopSeconds": 2.5
+    }
+  }
+}

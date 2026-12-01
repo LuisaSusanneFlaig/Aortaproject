@@ -1,0 +1,75 @@
+{
+  "story": "alex",
+  "step": "alex-flow-overview",
+  "source": "https://luisasusanneflaig.github.io/Aortaproject",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "rounds": 2,
+  "roundSeconds": 5,
+  "frames": 300,
+  "clips": {
+    "lines": {
+      "file": "study-clips\\alex_lines.mp4",
+      "bytes": 226123,
+      "loopDifference": 0,
+      "model": "assets/models/flow/Aneurism_pathlines_2cycles.glb",
+      "storyViewerSize": [
+        346,
+        630
+      ],
+      "background": "rgb(9, 9, 9)",
+      "antialias": false,
+      "camera": {
+        "position": [
+          0.14474,
+          0.02881,
+          0.28449
+        ],
+        "target": [
+          -0.00025,
+          0.00881,
+          -0.00049
+        ],
+        "fov": 38,
+        "near": 0.01,
+        "far": 8.92789
+      },
+      "framingScale": 0.56,
+      "speed": 0.5,
+      "loopSeconds": 2.5,
+      "rotationY": 1.5708
+    },
+    "particles": {
+      "file": "study-clips\\alex_particles.mp4",
+      "bytes": 1573194,
+      "loopDifference": 0,
+      "model": "assets/models/flow/Aneurism_pulsed_particles_2cycles.glb",
+      "storyViewerSize": [
+        346,
+        630
+      ],
+      "background": "rgb(9, 9, 9)",
+      "antialias": false,
+      "camera": {
+        "position": [
+          0.14474,
+          0.02881,
+          0.28449
+        ],
+        "target": [
+          -0.00025,
+          0.00881,
+          -0.00049
+        ],
+        "fov": 38,
+        "near": 0.01,
+        "far": 8.92789
+      },
+      "framingScale": 0.56,
+      "speed": 0.5,
+      "loopSeconds": 2.5,
+      "rotationY": 1.5708
+    }
+  }
+}
