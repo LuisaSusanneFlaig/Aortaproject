@@ -72,7 +72,11 @@ export function renderBasicElement(element) {
                     </aside>
                 `;
             }).join('');
-            return `<figure class="info-image${hotspots.length ? ' has-image-hotspot' : ''}"><img src="${element.src}" alt="${element.alt || ''}" style="aspect-ratio: ${element.aspect || '16 / 9'}">${hotspotMarkup}</figure>`;
+            // The hint tells readers that the red + markers open details (css/components/affordance.css).
+            // A label on the image (absolutely placed, so the figure keeps its
+            // height and the markers, placed in % of it, stay put).
+            const hint = hotspots.length ? `<span class="image-hotspot-hint">Click the + ${hotspots.length > 1 ? 'markers' : 'marker'} for details</span>` : '';
+            return `<figure class="info-image${hotspots.length ? ' has-image-hotspot' : ''}"><img src="${element.src}" alt="${element.alt || ''}" style="aspect-ratio: ${element.aspect || '16 / 9'}">${hotspotMarkup}${hint}</figure>`;
         }
         case 'video': return `<div class="info-video"><div class="video-container"><iframe src="${element.url}" frameborder="0" allowfullscreen></iframe></div></div>`;
         case 'stat': {
