@@ -65,7 +65,7 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Aortic dissection is rare, but it can be deadly. The circle chart stands for 100,000 people: the five dots are the cases diagnosed each year, the seven squares an estimate of cases that go undetected. Where the tear begins matters most, as the pie chart shows. Type A, about 60–65% of cases, involves the first part of the aorta and usually requires immediate treatment. Type B, about 35–40%, begins farther down, beyond the arteries to the head. Miriam\'s dissection is Type B, the red slice.',
+                    text: 'Aortic dissection is rare, but it can be deadly. The circle stands for 100,000 people: the five dots are the cases diagnosed each year, the seven squares an estimate of cases that go undetected. The pie chart shows where the tear begins. Type A, about 60–65%, involves the first part of the aorta and usually requires immediate treatment; Type B, about 35–40%, begins farther down. Miriam\'s dissection is Type B, the red slice.',
                     infoPopup: {
                         title: 'estimate',
                         text: 'Dots: diagnosed cases per year, averaged across studies worldwide. Squares: an estimate of undetected cases from Berlin and Brandenburg, where also counting dissections found only at autopsy gave about 12 cases per 100,000 people.'
@@ -120,11 +120,7 @@ export const dissectionStory = {
                 },
                 {
                     type: 'text',
-                    text: 'The original channel is called the true lumen; the new channel inside the wall is the false lumen. From then on, blood flows through two channels.'
-                },
-                {
-                    type: 'text',
-                    text: 'In Miriam\'s aorta, the entry tear lies just beyond the aortic arch. From there, a flap divides the aorta into the true and the false lumen until it ends further down.'
+                    text: 'The original channel is called the true lumen; the new channel inside the wall is the false lumen, so blood now flows through two channels. In Miriam\'s aorta, the entry tear lies just beyond the aortic arch, and the flap between the channels ends further down.'
                 },
                 {
                     type: 'reference',
@@ -190,7 +186,7 @@ export const dissectionStory = {
                 },
                 {
                     type: 'text',
-                    text: 'Flow also matters for blood clots. Virchow\'s triad names three conditions that make a clot more likely: slow or disturbed flow, a damaged vessel wall, and blood that clots easily. After a dissection, two can come together: blood slows and swirls in the false lumen, and the torn wall is exposed. In type B dissections like Miriam\'s, a partly clotted false lumen has been linked to a higher risk later on, so doctors watch it closely.',
+                    text: 'Flow also matters for blood clots. Virchow\'s triad names three conditions that make a clot more likely: slow or disturbed flow, a damaged vessel wall, and blood that clots easily. In the false lumen, blood can slow down and swirl next to the torn wall; in type B dissections, a partly clotted false lumen has been linked to a higher risk later on.',
                     infoPopup: {
                         title: 'Virchow\'s triad',
                         text: 'Virchow\'s triad names three conditions that favour a blood clot: slow or disturbed flow, an injured vessel wall, and blood that clots easily. Usually several act together. It is named after the pathologist Rudolf Virchow.'
@@ -217,7 +213,7 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'A dissection like Miriam\'s usually starts with strong warning signs. The chart shows how often each sign was reported by 1,891 people with acute Type B dissection, Miriam\'s type, in an international registry (IRAD). Still, no single sign proves a dissection.'
+                    text: 'A dissection like Miriam\'s usually starts with strong warning signs, as the chart of 1,891 people with acute Type B dissection in an international registry (IRAD) shows. But no single sign proves it, and symptoms can be atypical, such as confusion, fainting or hardly any pain, so a dissection can be missed at first.'
                 },
                 {
                     type: 'symptomBars',
@@ -229,10 +225,6 @@ export const dissectionStory = {
                         { icon: 'blood_pressure', label: 'High blood pressure', value: 64.6, color: '#c83c48', info: 'High blood pressure strains the aortic wall over years and is common in people with Type B dissection.' },
                         { icon: 'hand_bones', label: 'Migrating pain', value: 16.8, color: '#c83c48', info: 'The pain can move as the tear extends, for example from the chest toward the back or abdomen.' }
                     ]
-                },
-                {
-                    type: 'text',
-                    text: 'Symptoms can also be atypical: confusion, fainting, weakness or numbness when the tear reduces blood flow to the brain, spinal cord or a limb, sometimes with hardly any pain. Such cases are easily missed at first.'
                 },
                 {
                     type: 'reference',
@@ -304,11 +296,7 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Until the scan, nobody knows which type Miriam has, and Type A is a race against time: without surgery, about 1 to 2 in 100 people with Type A die per hour in the first two days. The first scan is therefore usually a CT, which takes minutes and is available around the clock. MRI shows the aorta as well but takes longer, so it is used later.'
-                },
-                {
-                    type: 'text',
-                    text: 'In a CT angiogram (CTA), a contrast agent injected into an arm vein makes the blood vessels visible on thin X-ray images. Clinicians follow the aorta, find the flap between the two channels, measure the aorta and check its branches. The red marking of Miriam\'s Type B dissection was added afterwards.'
+                    text: 'Until the scan, nobody knows which type Miriam has, and Type A is a race against time: without surgery, about 1 to 2 in 100 people with Type A die per hour in the first two days. The first scan is therefore a CT angiogram (CTA), which takes only minutes: a contrast agent injected into an arm vein makes the blood vessels visible, so clinicians can find the flap between the two channels. The red marking was added afterwards.'
                 },
                 {
                     type: 'image',
