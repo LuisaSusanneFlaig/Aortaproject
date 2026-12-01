@@ -104,11 +104,9 @@ body[data-story-version] #story .source-box .source-list li::before {
     content: none;
 }
 
-.source-disclosure .source-box a,
-body[data-story-version] #story .source-box a {
+/* URLs and DOIs in the sources: plain text, not links (js/components/basicElements.js). */
+.source-disclosure .source-box .source-id,
+body[data-story-version] #story .source-box .source-id {
     color: var(--color-text);
-    text-decoration: underline;
-    text-decoration-color: var(--color-text);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
 }

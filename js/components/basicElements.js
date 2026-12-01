@@ -3,12 +3,14 @@ import { collectAbbreviations, renderIcon, renderMaterialIcon } from './icons.js
 let inlineInfoPopupId = 0;
 let imageHotspotId = 0;
 
+// URLs and DOIs stay plain text, not links: study participants should not
+// leave the story for another site. They may break anywhere, so long URLs
+// wrap in narrow source boxes.
 export function renderReferenceText(value = '') {
     return value.replace(/https?:\/\/[^\s<]+|10\.\d{4,9}\/[-._;()/:A-Z0-9]+/gi, (match) => {
         const trailing = match.match(/[.,;:)]+$/)?.[0] || '';
         const target = trailing ? match.slice(0, -trailing.length) : match;
-        const href = target.startsWith('http') ? target : `https://doi.org/${target}`;
-        return `<a href="${href}" target="_blank" rel="noopener noreferrer">${target}</a>${trailing}`;
+        return `<span class="source-id">${target}</span>${trailing}`;
     });
 }
 
