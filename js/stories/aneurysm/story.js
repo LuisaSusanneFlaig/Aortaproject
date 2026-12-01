@@ -89,7 +89,7 @@ export const aneurysmStory = {
                 },
                 {
                     type: 'text',
-                    text: 'With every heartbeat, blood flows from the heart into the aortic root, rises, curves through the aortic arch and flows down into the body. Alex\'s aneurysm sits where the arch turns downward.'
+                    text: 'Blood leaves the heart through the aortic root and curves through the aortic arch. Alex\'s aneurysm sits where the arch turns downward.'
                 },
                 {
                     type: 'reference',
@@ -153,7 +153,7 @@ export const aneurysmStory = {
                     text: 'Flow also matters for blood clots. Virchow\'s triad names three conditions that make a clot more likely: slow or disturbed flow, a damaged vessel wall, and blood that clots easily. In orderly flow, clots rarely form; where flow slows down or swirls, the first condition is met.',
                     infoPopup: {
                         title: 'Virchow\'s triad',
-                        text: 'Virchow\'s triad names three conditions that favour a blood clot: slow or disturbed flow, an injured vessel wall, and blood that clots easily. Usually several act together. It is named after the pathologist Rudolf Virchow.'
+                        text: 'Usually several of the three conditions act together. The triad is named after the pathologist Rudolf Virchow, although he did not set it out in this form himself.'
                     }
                 },
                 {
@@ -288,20 +288,20 @@ export const aneurysmStory = {
                     // How the flow picture was made, per study version (js/modules/flowView.js).
                     infoPopup: {
                         title: 'simulated blood flow',
-                        text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Alex\'s aorta in the CTA scan. It is not measured, not blood recorded in his body, and not a prediction of his outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
+                        text: 'It is not blood recorded in Alex\'s body and not a prediction of his outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                     },
                     flowViews: {
                         particles: {
                             infoPopup: {
                                 title: 'simulated blood flow',
-                                text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Alex\'s aorta in the CTA scan. It is not measured, not blood recorded in his body, and not a prediction of his outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
+                                text: 'It is not blood recorded in Alex\'s body and not a prediction of his outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                             }
                         },
                         illustration: {
                             text: 'Here, the animated drawing of the blood flow through Alex\'s aorta appears next to the drawing of the reference aorta. Watch how the direction changes where his aorta widens.',
                             infoPopup: {
                                 title: 'animated drawing',
-                                text: 'This flow is drawn, not calculated or measured. It is not a computer simulation, not blood recorded in Alex\'s body and not a prediction of his outcome.'
+                                text: 'This flow is drawn by hand, not calculated by a computer simulation or measured. It is not blood recorded in Alex\'s body and not a prediction of his outcome.'
                             }
                         }
                     }
@@ -379,10 +379,10 @@ export const aneurysmStory = {
                 },
                 {
                     type: 'text',
-                    text: 'The lines grow with the heartbeat. All lines are red; watch how they bend and circle in the widened section. You can turn both models. What you see is a calculated picture, not a measurement.',
+                    text: 'The lines grow with the heartbeat. All lines are red; watch how they bend and circle in the widened section. You can turn both models.',
                     flowViews: {
-                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd, speed up or circle, the calculated flow does the same. All dots are red; watch how they slow down and circle in the widened section. You can turn both models. What you see is a calculated picture, not a measurement.' },
-                        illustration: { text: 'The arrows were drawn by hand to show the main direction of the blood: up from the heart, around the arch and down into the body. In the widened section, one slower arrow loops to show a swirl. Placement, length and speed of the arrows are design choices, not measurements.' }
+                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd, speed up or circle, the calculated flow does the same. All dots are red; watch how they slow down and circle in the widened section. You can turn both models.' },
+                        illustration: { text: 'The arrows were drawn by hand to show the main direction of the blood: up from the heart, around the arch and on toward the legs. In the widened section, one slower arrow loops to show a swirl. Placement, length and speed of the arrows are design choices.' }
                     }
                 }
             ]
@@ -450,7 +450,7 @@ export const aneurysmStory = {
                         {
                             eyebrow: 'With the care team',
                             title: 'Medication',
-                            info: 'Medication may be used to manage blood pressure and reduce strain on the aorta.'
+                            info: 'Medicines can slow the widening of the aorta; the care team adjusts them at the regular checks.'
                         },
                         {
                             eyebrow: 'In everyday life',
@@ -461,7 +461,7 @@ export const aneurysmStory = {
                         {
                             eyebrow: 'Long term',
                             title: 'Regular imaging',
-                            info: 'Follow-up imaging tracks the size and shape of the aorta over time.'
+                            info: 'Scans at regular intervals show early whether the aorta keeps growing, so treatment can start in time.'
                         },
                         {
                             eyebrow: 'In the family',

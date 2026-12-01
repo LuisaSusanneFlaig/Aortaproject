@@ -120,7 +120,7 @@ export const dissectionStory = {
                 },
                 {
                     type: 'text',
-                    text: 'The original channel is called the true lumen; the new channel inside the wall is the false lumen, so blood now flows through two channels. In Miriam\'s aorta, the entry tear lies just beyond the aortic arch, and the flap between the channels ends further down.'
+                    text: 'The original channel is called the true lumen; the new channel inside the wall is the false lumen. In Miriam\'s aorta, the entry tear lies just beyond the aortic arch, and the flap between the channels ends further down.'
                 },
                 {
                     type: 'reference',
@@ -174,7 +174,7 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'To read the flow in Miriam\'s dissected aorta, first look at her own aorta, scanned years before the tear. Because of Marfan syndrome it was not perfectly healthy, but it still had a single channel.'
+                    text: 'To read the flow in Miriam\'s dissected aorta, first look at her own aorta, scanned years before the tear. Because of Marfan syndrome, it was not perfectly healthy even then.'
                 },
                 {
                     type: 'text',
@@ -189,7 +189,7 @@ export const dissectionStory = {
                     text: 'Flow also matters for blood clots. Virchow\'s triad names three conditions that make a clot more likely: slow or disturbed flow, a damaged vessel wall, and blood that clots easily. In the false lumen, blood can slow down and swirl next to the torn wall; in type B dissections, a partly clotted false lumen has been linked to a higher risk later on.',
                     infoPopup: {
                         title: 'Virchow\'s triad',
-                        text: 'Virchow\'s triad names three conditions that favour a blood clot: slow or disturbed flow, an injured vessel wall, and blood that clots easily. Usually several act together. It is named after the pathologist Rudolf Virchow.'
+                        text: 'Usually several of the three conditions act together. The triad is named after the pathologist Rudolf Virchow, although he did not set it out in this form himself.'
                     }
                 },
                 {
@@ -273,7 +273,7 @@ export const dissectionStory = {
                         {
                             icon: 'radiology_aorta',
                             title: 'Aortic imaging',
-                            info: 'The first choice is a scan that is fast and available around the clock; others are alternatives in some situations.'
+                            info: 'Only imaging can confirm a dissection and show where it begins; the next section shows how.'
                         }
                     ]
                 },
@@ -345,20 +345,20 @@ export const dissectionStory = {
                     // How the flow picture was made, per study version (js/modules/flowView.js).
                     infoPopup: {
                         title: 'simulated blood flow',
-                        text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Miriam\'s aorta in the CTA scan. It is not measured, not blood recorded in her body, and not a prediction of her outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
+                        text: 'It is not blood recorded in Miriam\'s body and not a prediction of her outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                     },
                     flowViews: {
                         particles: {
                             infoPopup: {
                                 title: 'simulated blood flow',
-                                text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Miriam\'s aorta in the CTA scan. It is not measured, not blood recorded in her body, and not a prediction of her outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
+                                text: 'It is not blood recorded in Miriam\'s body and not a prediction of her outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                             }
                         },
                         illustration: {
                             text: 'Here, the animated drawing of the blood flow through both channels of Miriam\'s dissected aorta appears next to the drawing of her aorta before the dissection. Watch how the tear changes the route of the blood.',
                             infoPopup: {
                                 title: 'animated drawing',
-                                text: 'This flow is drawn, not calculated or measured. It is not a computer simulation, not blood recorded in Miriam\'s body and not a prediction of her outcome.'
+                                text: 'This flow is drawn by hand, not calculated by a computer simulation or measured. It is not blood recorded in Miriam\'s body and not a prediction of her outcome.'
                             }
                         }
                     }
@@ -428,7 +428,7 @@ export const dissectionStory = {
                 },
                 {
                     type: 'text',
-                    text: 'The blood still travels from the heart through the arch and down into the body, but after the tear it flows through two channels. Most of it stays in the true lumen; some enters the false lumen and circles there, unlike the orderly laminar flow of her aorta before the dissection. This swirling can change the forces on her weakened wall and matters for the treatment decisions that follow.'
+                    text: 'The blood still travels down from the heart, but after the tear it flows through two channels. Most of it stays in the true lumen; some enters the false lumen and circles there, unlike the orderly laminar flow beside it. This swirling can change the forces on her weakened wall and matters for the treatment decisions that follow.'
                 },
                 // How the flow picture of each study version was made (js/modules/flowView.js).
                 {
@@ -440,15 +440,15 @@ export const dissectionStory = {
                     text: 'A follow-up CTA scan, taken about six weeks after the dissection, was turned into a 3D model of the inside of Miriam\'s aorta with both channels. For the CFD simulation, this space is divided into millions of tiny cells, and a computer calculates the speed and direction of the blood in each cell over several heartbeats. From starting points at the entrance of the aorta, this movement is followed step by step; each trail is a pathline, the route a tiny portion of blood would take.',
                     flowViews: {
                         particles: { text: 'A follow-up CTA scan, taken about six weeks after the dissection, was turned into a 3D model of the inside of Miriam\'s aorta with both channels. For the CFD simulation, this space is divided into millions of tiny cells, and a computer calculates the speed and direction of the blood in each cell over several heartbeats. Virtual particles released at the entrance of the aorta are carried along by this movement, frame by frame.' },
-                        illustration: { text: 'A CTA scan of Miriam\'s aorta was turned into a 3D model. Its outline, with the flap that divides it into two channels, was traced by hand and simplified: the shape and the two channels are kept, fine details of the wall are left out. Her aorta before the dissection was drawn the same way.' }
+                        illustration: { text: 'A CTA scan of Miriam\'s aorta was turned into a 3D model. Its outline, with the flap that divides it into two channels, was traced by hand and simplified: the shape and the two channels are kept, fine details of the wall are left out. The reference aorta beside it was drawn the same way.' }
                     }
                 },
                 {
                     type: 'text',
-                    text: 'The lines grow with the heartbeat. All lines are red; the labels show the true and the false lumen, so you can follow how the blood splits at the tear. You can turn both models. What you see is a calculated picture, not a measurement.',
+                    text: 'The lines grow with the heartbeat. All lines are red; the labels show the true and the false lumen, so you can follow how the blood splits at the tear. You can turn both models.',
                     flowViews: {
-                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd, speed up or circle, the calculated flow does the same. All dots are red; the labels show the true and the false lumen, so you can follow how the blood splits at the tear. You can turn both models. What you see is a calculated picture, not a measurement.' },
-                        illustration: { text: 'The arrows were drawn by hand to show the main direction of the blood: up from the heart, around the arch and down into the body. One arrow follows the true channel; two slower arrows swirl below the tear and follow the false channel until both channels meet again. Placement, length and speed of the arrows are design choices, not measurements.' }
+                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd, speed up or circle, the calculated flow does the same. All dots are red; the labels show the true and the false lumen, so you can follow how the blood splits at the tear. You can turn both models.' },
+                        illustration: { text: 'The arrows were drawn by hand to show the main direction of the blood: up from the heart, around the arch and on toward the legs. One arrow follows the true channel; two slower arrows swirl below the tear and follow the false channel until both channels meet again. Placement, length and speed of the arrows are design choices.' }
                     }
                 }
             ]
@@ -516,7 +516,7 @@ export const dissectionStory = {
                         {
                             eyebrow: 'Every day',
                             title: 'Blood‑pressure control',
-                            info: 'The most important part of aftercare: daily medicine keeps blood pressure and heart rate low and reduces the force of each heartbeat on her weakened aorta.'
+                            info: 'The most important part of aftercare: Miriam takes her blood-pressure medicine every day, for life, and has her blood pressure and heart rate checked regularly.'
                         },
                         {
                             eyebrow: 'After the acute phase',
