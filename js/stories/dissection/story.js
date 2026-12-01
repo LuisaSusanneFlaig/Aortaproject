@@ -65,10 +65,10 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Aortic dissection is rare, but rarity does not make it insignificant: a small number of cases can have extremely serious consequences. The circle chart on the left shows what rare means. The circle stands for 100,000 people; the five dots are the cases diagnosed each year, and the seven squares are an estimate of cases that may go undetected. What happens next depends strongly on where the dissection begins, as the pie chart below it shows. Type A, about 60–65% of cases, involves the first part of the aorta as it leaves the heart and usually requires immediate treatment. Type B, about 35–40% of cases, begins farther down, beyond the arteries leading to the head, and may follow a different treatment path. This makes aortic dissection an important example of how a single anatomical difference can fundamentally change a medical situation. Miriam\'s dissection is Type B, the red slice of the pie chart.',
+                    text: 'Aortic dissection is rare, but it can be deadly. The circle chart stands for 100,000 people: the five dots are the cases diagnosed each year, the seven squares an estimate of cases that go undetected. Where the tear begins matters most, as the pie chart shows. Type A, about 60–65% of cases, involves the first part of the aorta and usually requires immediate treatment. Type B, about 35–40%, begins farther down, beyond the arteries to the head. Miriam\'s dissection is Type B, the red slice.',
                     infoPopup: {
                         title: 'estimate',
-                        text: 'Dots: diagnosed cases per year, an average of studies worldwide. Squares: an estimate of undetected cases, based on autopsy data from one region of Germany. When a study in Berlin and Brandenburg also counted dissections near the heart that were found only at autopsy, it arrived at about 12 cases per 100,000 people.'
+                        text: 'Dots: diagnosed cases per year, averaged across studies worldwide. Squares: an estimate of undetected cases from Berlin and Brandenburg, where also counting dissections found only at autopsy gave about 12 cases per 100,000 people.'
                     }
                 },
                 {
@@ -116,15 +116,15 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Before the tear, Miriam\'s aorta was one continuous vessel with a single channel for blood. Its wall is built from three layers: the inner wall, a strong middle layer, and an outer layer. In a dissection, blood enters through a tear in the inner wall and pushes between the layers, splitting the wall apart.'
+                    text: 'Before the tear, Miriam\'s aorta had a single channel. Its wall has three layers. In a dissection, blood enters through a tear in the inner layer and pushes between the layers, splitting the wall apart.'
                 },
                 {
                     type: 'text',
-                    text: 'The original channel is called the true lumen; the new channel inside the wall is called the false lumen. From that moment, the aorta is no longer just a pipe carrying blood downward. It has become a divided pathway.'
+                    text: 'The original channel is called the true lumen; the new channel inside the wall is the false lumen. From then on, blood flows through two channels.'
                 },
                 {
                     type: 'text',
-                    text: 'In Miriam\'s aorta, blood leaves the heart and curves through the aortic arch as usual. Just beyond the arch, the entry tear marks where the flap begins. From there, the flap divides the aorta into the true and false lumen until it ends further down.'
+                    text: 'In Miriam\'s aorta, the entry tear lies just beyond the aortic arch. From there, a flap divides the aorta into the true and the false lumen until it ends further down.'
                 },
                 {
                     type: 'reference',
@@ -178,22 +178,22 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Before we look at the blood flow in Miriam\'s dissected aorta, it helps to see how blood moved through it before the tear. This is Miriam\'s own aorta, scanned years before the dissection. Because of her Marfan syndrome, it was not a healthy aorta even then, but it still had a single channel. It shows where the blood travels on its way from the heart through the arch and down into the body.'
+                    text: 'To read the flow in Miriam\'s dissected aorta, first look at her own aorta, scanned years before the tear. Because of Marfan syndrome it was not perfectly healthy, but it still had a single channel.'
                 },
                 {
                     type: 'text',
-                    text: 'In this aorta, blood moves as one orderly stream. This is called laminar flow. It is the baseline for the rest of Miriam\'s story: later, the same view shows what her divided aorta does to this order.',
+                    text: 'Here, blood moves as one orderly stream from the heart through the arch and down into the body. This is called laminar flow, the baseline for Miriam\'s aorta later on.',
                     infoPopup: {
                         title: 'laminar flow',
-                        text: 'In laminar flow, blood moves in layers that slide past each other, usually fastest in the middle of the vessel and slower near the wall, with hardly any swirling.'
+                        text: 'In laminar flow, blood moves in layers that slide past each other, fastest in the middle and slower near the wall, with hardly any swirling.'
                     }
                 },
                 {
                     type: 'text',
-                    text: 'Flow also matters for blood clots. Doctors use Virchow\'s triad to describe three conditions that make a clot more likely: slow or disturbed blood flow, a damaged vessel wall, and blood that clots more easily than usual. In the orderly flow of this aorta, blood keeps moving, so clots rarely form. After a dissection, two of the three can come together: blood can slow down and swirl in the false lumen, and the torn wall exposes layers that are normally hidden. The false lumen can then partly fill with clot. In type B dissections like Miriam\'s, a partly clotted false lumen has been linked to a higher risk later on, so doctors watch it closely.',
+                    text: 'Flow also matters for blood clots. Virchow\'s triad names three conditions that make a clot more likely: slow or disturbed flow, a damaged vessel wall, and blood that clots easily. After a dissection, two can come together: blood slows and swirls in the false lumen, and the torn wall is exposed. In type B dissections like Miriam\'s, a partly clotted false lumen has been linked to a higher risk later on, so doctors watch it closely.',
                     infoPopup: {
                         title: 'Virchow\'s triad',
-                        text: 'Virchow\'s triad names three conditions that favour a blood clot (thrombus): slow or disturbed blood flow, injury to the vessel wall, and blood that clots more easily than usual. Usually several of them act together. The triad carries the name of the pathologist Rudolf Virchow, although he did not set it out in this form himself.'
+                        text: 'Virchow\'s triad names three conditions that favour a blood clot: slow or disturbed flow, an injured vessel wall, and blood that clots easily. Usually several act together. It is named after the pathologist Rudolf Virchow.'
                     }
                 },
                 {
@@ -217,22 +217,22 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'A dissection like Miriam\'s usually announces itself with strong warning signs. The chart shows how often each warning sign was reported by 1,891 people with acute Type B dissection, the type Miriam has, in an international registry (IRAD). Still, no single sign proves a dissection, and a fainting episode, a normal heart tracing, or a normal chest X-ray cannot safely rule it in or out. Symptoms are only the first clue.'
+                    text: 'A dissection like Miriam\'s usually starts with strong warning signs. The chart shows how often each sign was reported by 1,891 people with acute Type B dissection, Miriam\'s type, in an international registry (IRAD). Still, no single sign proves a dissection.'
                 },
                 {
                     type: 'symptomBars',
                     subtitle: '1,891 people with acute Type B dissection',
                     items: [
-                        { icon: 'bolt', label: 'Severe or worst-ever pain', value: 88.7, color: '#c83c48', info: 'Many people describe the pain as tearing or ripping, unlike any pain they have felt before. It needs urgent medical assessment.' },
-                        { icon: 'rib_cage', label: 'Chest or back pain', value: 88.7, color: '#c83c48', info: 'The pain can be felt in the chest, the back, or both. Its location alone cannot confirm a dissection. Type A dissections cause similar warning signs, with chest pain being more common there.' },
-                        { icon: 'acute', label: 'Sudden onset', value: 85.4, color: '#c83c48', info: 'Dissection pain usually reaches its full strength within moments, unlike pain that builds up slowly. This abrupt start is a clinical clue.' },
-                        { icon: 'blood_pressure', label: 'High blood pressure', value: 64.6, color: '#c83c48', info: 'High blood pressure strains the aortic wall over years and is one of the most common findings in people with Type B dissection.' },
-                        { icon: 'hand_bones', label: 'Migrating pain', value: 16.8, color: '#c83c48', info: 'The pain seems to move as the tear extends along the aorta, for example from the chest toward the back or abdomen.' }
+                        { icon: 'bolt', label: 'Severe or worst-ever pain', value: 88.7, color: '#c83c48', info: 'Many people describe a tearing or ripping pain unlike any before. It needs urgent medical assessment.' },
+                        { icon: 'rib_cage', label: 'Chest or back pain', value: 88.7, color: '#c83c48', info: 'The pain can sit in the chest, the back or both; its location alone cannot confirm a dissection.' },
+                        { icon: 'acute', label: 'Sudden onset', value: 85.4, color: '#c83c48', info: 'The pain reaches full strength within moments instead of building up slowly.' },
+                        { icon: 'blood_pressure', label: 'High blood pressure', value: 64.6, color: '#c83c48', info: 'High blood pressure strains the aortic wall over years and is common in people with Type B dissection.' },
+                        { icon: 'hand_bones', label: 'Migrating pain', value: 16.8, color: '#c83c48', info: 'The pain can move as the tear extends, for example from the chest toward the back or abdomen.' }
                     ]
                 },
                 {
                     type: 'text',
-                    text: 'Not every dissection looks like this, though: the symptoms are often atypical. Some people mainly seem restless or agitated. Others show neurological signs such as confusion, fainting, weakness, or numbness, because the tear can reduce blood flow to the brain, the spinal cord, or a limb. Sometimes there is hardly any pain at all. Such presentations are easily mistaken for other illnesses, which is why a dissection can be missed at first.'
+                    text: 'Symptoms can also be atypical: confusion, fainting, weakness or numbness when the tear reduces blood flow to the brain, spinal cord or a limb, sometimes with hardly any pain. Such cases are easily missed at first.'
                 },
                 {
                     type: 'reference',
@@ -254,10 +254,10 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'For Miriam, everything has to happen fast: a suspected dissection is an emergency. Before the scan, the team gathers quick clues at the bedside and from blood tests, including a test called D-dimer. These clues help judge how urgent the situation is and whether blood flow to the brain, kidneys, gut, or legs may be affected, but only imaging can confirm the diagnosis.',
+                    text: 'For Miriam, everything has to happen fast: a suspected dissection is an emergency. Bedside checks and blood tests, including D-dimer, show how urgent it is and whether organs may lack blood, but only imaging can confirm the diagnosis.',
                     infoPopup: {
                         title: 'D-dimer',
-                        text: 'D-dimer is a protein fragment released when a blood clot breaks down. In people with a low likelihood of dissection, a negative result can help rule it out. But the test is non-specific: D-dimer is also raised by infection, cancer, sepsis, and many other conditions. A positive result therefore does not prove a tear, so the test is never used alone.'
+                        text: 'D-dimer is released when a blood clot breaks down. In people with a low likelihood of dissection, a negative result can help rule it out. Many other conditions also raise it, so a positive result proves nothing on its own.'
                     }
                 },
                 {
@@ -266,22 +266,22 @@ export const dissectionStory = {
                         {
                             icon: 'genetics_svg',
                             title: 'Marfan Risk',
-                            info: 'Marfan syndrome or a known aortic disease makes clinicians think of a dissection earlier, because the condition weakens the aortic wall. The team therefore asks about it, and about when the pain began.'
+                            info: 'Marfan syndrome or a known aortic disease makes clinicians think of a dissection earlier, so they ask about it and about when the pain began.'
                         },
                         {
                             icon: 'monitor_heart_svg',
                             title: 'Assessment',
-                            info: 'Clinicians compare blood pressure and pulse strength between limbs and check for new weakness, confusion, fainting, or a painful or cool limb.'
+                            info: 'Clinicians compare blood pressure and pulses between limbs and look for new weakness, confusion, fainting, or a cool, painful limb.'
                         },
                         {
                             icon: 'labs_svg',
                             title: 'Lab tests',
-                            info: 'Tests of organ function show whether the kidneys, liver, or gut are getting enough blood.'
+                            info: 'Tests show whether the kidneys, liver or gut are getting enough blood.'
                         },
                         {
                             icon: 'radiology_aorta',
                             title: 'Aortic imaging',
-                            info: 'Different imaging techniques can be used. The first choice is usually one that is fast and widely available; others are alternatives in some situations.'
+                            info: 'The first choice is a scan that is fast and available around the clock; others are alternatives in some situations.'
                         }
                     ]
                 },
@@ -304,11 +304,11 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'At this point, nobody knows yet which type of dissection Miriam has, and a Type A dissection is a race against time. The classic estimate is that without surgery, about 1 to 2 in every 100 people with Type A die per hour in the first two days. That is why the first scan is usually a CT: it takes only minutes, is available around the clock, and shows the whole aorta and its branches. An MRI shows the aorta just as well, but it takes much longer, is not always available at night, and makes it harder to watch over and treat an unstable patient during the scan. It can be used later, when time is no longer critical.'
+                    text: 'Until the scan, nobody knows which type Miriam has, and Type A is a race against time: without surgery, about 1 to 2 in 100 people with Type A die per hour in the first two days. The first scan is therefore usually a CT, which takes minutes and is available around the clock. MRI shows the aorta as well but takes longer, so it is used later.'
                 },
                 {
                     type: 'text',
-                    text: 'A CT angiogram (CTA) is a CT scan that shows the blood vessels. A contrast agent is injected into a vein in the arm while the scanner takes many thin X-ray images. The contrast makes blood inside the aorta visible. From these images, clinicians can follow the vessel through the chest and abdomen, identify the flap separating the two channels, measure the aorta, and check the branch vessels. The red marking was added during image editing to highlight Miriam\'s Type B dissection; it was not red in the original scan.'
+                    text: 'In a CT angiogram (CTA), a contrast agent injected into an arm vein makes the blood vessels visible on thin X-ray images. Clinicians follow the aorta, find the flap between the two channels, measure the aorta and check its branches. The red marking of Miriam\'s Type B dissection was added afterwards.'
                 },
                 {
                     type: 'image',
@@ -353,24 +353,24 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Here, the simulated blood flow through both channels of Miriam\'s dissected aorta appears next to her aorta before the dissection, from earlier. Watch how the tear changes the route of the blood. The flow was not measured: it comes from a computer simulation (CFD) based on Miriam\'s CTA scan.',
+                    text: 'Here, the simulated blood flow through both channels of Miriam\'s dissected aorta appears next to her aorta before the dissection. Watch how the tear changes the route of the blood. The flow was not measured: a computer simulation (CFD) calculated it from Miriam\'s CTA scan.',
                     // How the flow picture was made, per study version (js/modules/flowView.js).
                     infoPopup: {
                         title: 'simulated blood flow',
-                        text: 'This flow comes from a CFD simulation (computational fluid dynamics): a computer calculates it from the shape of Miriam\'s aorta in the CTA scan. It is not measured flow, not blood recorded in Miriam\'s body, and not a prediction of her individual outcome. Every simulation rests on assumptions; the vessel wall, for example, is usually treated as rigid.'
+                        text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Miriam\'s aorta in the CTA scan. It is not measured, not blood recorded in her body, and not a prediction of her outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                     },
                     flowViews: {
                         particles: {
                             infoPopup: {
                                 title: 'simulated blood flow',
-                                text: 'This flow comes from a CFD simulation (computational fluid dynamics): a computer calculates it from the shape of Miriam\'s aorta in the CTA scan. It is not measured flow, not blood recorded in Miriam\'s body, and not a prediction of her individual outcome. Every simulation rests on assumptions; the vessel wall, for example, is usually treated as rigid.'
+                                text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Miriam\'s aorta in the CTA scan. It is not measured, not blood recorded in her body, and not a prediction of her outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                             }
                         },
                         illustration: {
-                            text: 'Here, the animated drawing of the blood flow through both channels of Miriam\'s dissected aorta appears next to the drawing of her aorta before the dissection, from earlier. Watch how the tear changes the route of the blood.',
+                            text: 'Here, the animated drawing of the blood flow through both channels of Miriam\'s dissected aorta appears next to the drawing of her aorta before the dissection. Watch how the tear changes the route of the blood.',
                             infoPopup: {
                                 title: 'animated drawing',
-                                text: 'This flow is drawn, not calculated or measured. It is not the result of a computer simulation, not blood recorded in Miriam\'s body and not a prediction of her individual outcome.'
+                                text: 'This flow is drawn, not calculated or measured. It is not a computer simulation, not blood recorded in Miriam\'s body and not a prediction of her outcome.'
                             }
                         }
                     }
@@ -440,7 +440,7 @@ export const dissectionStory = {
                 },
                 {
                     type: 'text',
-                    text: 'In Miriam\'s aorta, flow speed and direction vary across the vessel, and swirling areas may change the forces on her weakened wall, unlike the orderly laminar flow of her aorta before the dissection, beside it. This difference helps explain why blood movement matters for the treatment decisions that follow.'
+                    text: 'The blood still travels from the heart through the arch and down into the body, but after the tear it flows through two channels. Most of it stays in the true lumen; some enters the false lumen and circles there, unlike the orderly laminar flow of her aorta before the dissection. This swirling can change the forces on her weakened wall and matters for the treatment decisions that follow.'
                 },
                 // How the flow picture of each study version was made (js/modules/flowView.js).
                 {
@@ -449,18 +449,18 @@ export const dissectionStory = {
                 },
                 {
                     type: 'text',
-                    text: 'It starts with a CTA scan of Miriam\'s aorta: a follow-up scan, taken about six weeks after the dissection. From its slices, a 3D model of the inside of her aorta, with both channels, was built. For the CFD simulation (computational fluid dynamics), this space is divided into millions of tiny cells, the amount of blood that flows in and out is set, and a computer solves the equations of fluid motion in every cell over several heartbeats. The result is the speed and direction of the blood at every point and moment. Starting points are spread across the entrance of the aorta, and from each one this movement is followed step by step. The trail that a starting point leaves is a pathline: the route a tiny portion of blood would take.',
+                    text: 'A follow-up CTA scan, taken about six weeks after the dissection, was turned into a 3D model of the inside of Miriam\'s aorta with both channels. For the CFD simulation, this space is divided into millions of tiny cells, and a computer calculates the speed and direction of the blood in each cell over several heartbeats. From starting points at the entrance of the aorta, this movement is followed step by step; each trail is a pathline, the route a tiny portion of blood would take.',
                     flowViews: {
-                        particles: { text: 'It starts with a CTA scan of Miriam\'s aorta: a follow-up scan, taken about six weeks after the dissection. From its slices, a 3D model of the inside of her aorta, with both channels, was built. For the CFD simulation (computational fluid dynamics), this space is divided into millions of tiny cells, the amount of blood that flows in and out is set, and a computer solves the equations of fluid motion in every cell over several heartbeats. The result is the speed and direction of the blood at every point and moment. From these results, a flow-visualization program releases virtual particles at the entrance of the aorta and carries them along with this movement, frame by frame.' },
-                        illustration: { text: 'It starts with a CTA scan of Miriam\'s aorta. From its slices, a 3D model of her aorta was built, and the outline, with the flap that divides it into two channels, was traced by hand from this model and then simplified: the shape and the two channels are kept, fine details of the vessel wall are left out. Her aorta before the dissection was drawn in the same way from its 3D model.' }
+                        particles: { text: 'A follow-up CTA scan, taken about six weeks after the dissection, was turned into a 3D model of the inside of Miriam\'s aorta with both channels. For the CFD simulation, this space is divided into millions of tiny cells, and a computer calculates the speed and direction of the blood in each cell over several heartbeats. Virtual particles released at the entrance of the aorta are carried along by this movement, frame by frame.' },
+                        illustration: { text: 'A CTA scan of Miriam\'s aorta was turned into a 3D model. Its outline, with the flap that divides it into two channels, was traced by hand and simplified: the shape and the two channels are kept, fine details of the wall are left out. Her aorta before the dissection was drawn the same way.' }
                     }
                 },
                 {
                     type: 'text',
-                    text: 'In the animation, the lines grow as the heartbeat goes on. All lines are red, in Miriam\'s aorta and in her aorta before the dissection; the labels show where the true and the false lumen lie, so you can follow how the blood splits at the tear. You can turn both models. What you see stays a calculated picture, with the assumptions explained in the note on the simulated blood flow above.',
+                    text: 'The lines grow with the heartbeat. All lines are red; the labels show the true and the false lumen, so you can follow how the blood splits at the tear. You can turn both models. What you see is a calculated picture, not a measurement.',
                     flowViews: {
-                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd together, speed up or circle, the calculated flow does the same. All dots are red, in Miriam\'s aorta and in her aorta before the dissection; the labels show where the true and the false lumen lie, so you can follow how the blood splits at the tear. You can turn both models. What you see stays a calculated picture, with the assumptions explained in the note on the simulated blood flow above.' },
-                        illustration: { text: 'The arrows were drawn by hand on top of the drawings to show the main direction of the blood: up from the heart, into the branches, around the arch and down through the body. In Miriam\'s aorta, one arrow follows the true channel. Two slower arrows swirl below the tear and follow the false channel until both channels meet again further down. On the page, the arrows grow from the heart downwards and then start again. Where they are placed, how long they are and how fast they move are design choices, not measurements.' }
+                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd, speed up or circle, the calculated flow does the same. All dots are red; the labels show the true and the false lumen, so you can follow how the blood splits at the tear. You can turn both models. What you see is a calculated picture, not a measurement.' },
+                        illustration: { text: 'The arrows were drawn by hand to show the main direction of the blood: up from the heart, around the arch and down into the body. One arrow follows the true channel; two slower arrows swirl below the tear and follow the false channel until both channels meet again. Placement, length and speed of the arrows are design choices, not measurements.' }
                     }
                 }
             ]
@@ -475,10 +475,10 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Miriam\'s treatment hinges on one question: is the dissection causing complications? If not, she is treated in hospital with medicine and watched closely. If complications appear, the team may recommend repairing the aorta, for example with TEVAR, a stent graft placed from inside the aorta to cover the main tear.',
+                    text: 'Miriam\'s treatment hinges on one question: is the dissection causing complications? The false channel can bulge, rupture or cut off the blood supply to organs. Without complications, she is treated in hospital with medicine and watched closely. With them, the team may repair the aorta, for example with TEVAR, a stent graft placed from inside the aorta to cover the main tear.',
                     infoPopup: {
                         title: 'TEVAR',
-                        text: 'TEVAR means thoracic endovascular aortic repair. Through an artery, usually in the groin, doctors guide a catheter carrying a fabric-covered metal stent graft to the chest aorta. Once opened, it lines the inside of the vessel and helps blood flow through the intended channel. Suitability depends on the tear\'s position, the branch vessels, and the strength of the aortic wall, so it is not suitable for every anatomy or every person.'
+                        text: 'TEVAR means thoracic endovascular aortic repair: through an artery in the groin, doctors guide a fabric-covered metal stent graft to the chest aorta, where it lines the vessel and steers blood into the intended channel. It does not suit every anatomy or every person.'
                     }
                 },
                 {
@@ -491,13 +491,13 @@ export const dissectionStory = {
                             icon: 'prescriptions',
                             label: 'Uncomplicated Type B',
                             treatment: 'Medical therapy',
-                            info: 'Medicines lower heart rate and blood pressure to reduce the force on the damaged wall. Pain relief and close checks of pulses, organ function, and repeat images complete the hospital care.'
+                            info: 'Medicines lower heart rate and blood pressure to reduce the force on the damaged wall, with pain relief and close checks in hospital.'
                         },
                         {
                             icon: 'medical_services',
                             label: 'Complicated Type B',
                             treatment: 'Aortic treatment',
-                            info: 'A dissection counts as complicated if blood flow to an organ is reduced, the aorta is enlarging or leaking, pain persists, or blood pressure cannot be controlled. Because of Miriam\'s Marfan syndrome, the team weighs TEVAR against open surgery with particular care.'
+                            info: 'Complicated means reduced blood flow to an organ, an enlarging or leaking aorta, ongoing pain or blood pressure that cannot be controlled. With Marfan syndrome, the team weighs TEVAR against open surgery with particular care.'
                         }
                     ]
                 },
@@ -520,7 +520,7 @@ export const dissectionStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'After the emergency, Miriam\'s care changes pace: from getting her through the acute phase to protecting her aorta for the long term, lowering the chance of further problems and finding changes early. Because she has Marfan syndrome, this follow-up lasts a lifetime, and because the condition is inherited, her family becomes part of the story too.'
+                    text: 'After the emergency, Miriam\'s care shifts to protecting her aorta for life and finding changes early. Because Marfan syndrome is inherited, her family is part of this too.'
                 },
                 {
                     type: 'preventionTimeline',
@@ -528,28 +528,28 @@ export const dissectionStory = {
                         {
                             eyebrow: 'Every day',
                             title: 'Blood‑pressure control',
-                            info: 'The most important part of aftercare: Miriam takes medicine every day to keep her blood pressure and heart rate low, and has them checked regularly. This reduces the force of each heartbeat on her weakened aorta.'
+                            info: 'The most important part of aftercare: daily medicine keeps blood pressure and heart rate low and reduces the force of each heartbeat on her weakened aorta.'
                         },
                         {
                             eyebrow: 'After the acute phase',
                             title: 'Rehabilitation',
-                            info: 'Once the acute phase is over, a supervised program can help rebuild stamina and confidence step by step.'
+                            info: 'A supervised program helps rebuild stamina and confidence step by step.'
                         },
                         {
                             eyebrow: 'In everyday life',
                             title: 'Movement',
                             icon: 'directions_walk',
-                            info: 'Walking is encouraged: regular, relaxed walks keep Miriam fit without straining her aorta. What she avoids is heavy lifting, pressing, and sudden all-out effort, because they make blood pressure rise sharply.'
+                            info: 'Regular, relaxed walks keep Miriam fit. She avoids heavy lifting, pressing and sudden all-out effort, because they make blood pressure rise sharply.'
                         },
                         {
                             eyebrow: 'Long term',
                             title: 'Regular CT follow‑up',
-                            info: 'Follow-up CT scans check whether the aorta is widening or the false lumen is changing. After a dissection treated with medicine alone, they are commonly done at about 1, 6, and 12 months, then yearly if stable. The schedule can change with findings.'
+                            info: 'CT scans check whether the aorta widens or the false lumen changes, commonly at about 1, 6 and 12 months, then yearly if stable.'
                         },
                         {
                             eyebrow: 'In the family',
                             title: 'Genetic risk',
-                            info: 'Marfan syndrome is inherited, so relatives may share the risk even if they feel well. Genetic counseling can explain testing, and close relatives may be offered heart imaging to look for aortic enlargement.'
+                            info: 'Relatives may share the risk even if they feel well. Genetic counseling explains testing, and close relatives may be offered aortic imaging.'
                         }
                     ]
                 },

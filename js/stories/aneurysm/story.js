@@ -47,10 +47,10 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Before Alex\'s scan becomes personal, the two charts set the wider scene. The left chart, “Deaths”, shows that more people worldwide are dying with aortic aneurysm than in earlier decades: its line rises by 74%, from 88,353 in 1990 to 153,927 in 2021. This is partly because populations are growing and aging. The right chart shows the opposite trend: measured as a standardized death rate, the risk of dying fell by 27%, from 2.54 to 1.86 per 100,000 people. This suggests that diagnostics and treatment methods are improving. In both charts, the dotted line to 2030 is a projection, not a measurement.',
+                    text: 'Worldwide, more people now die with aortic aneurysm than in 1990: the left chart, “Deaths”, rises by 74%, from 88,353 to 153,927 in 2021, partly because populations grow and age. The right chart shows the standardized death rate, which fell by 27%, from 2.54 to 1.86 per 100,000 people: the individual risk of dying has gone down. The dotted lines to 2030 are projections, not measurements.',
                     infoPopup: {
                         title: 'standardized death rate',
-                        text: 'Older people die more often than younger people. When a population grows older, more deaths are expected even if the disease has not become more dangerous. A standardized death rate removes this effect: it counts deaths as if the population had the same age mix in every year. If this rate falls, the risk of dying itself has fallen.'
+                        text: 'Older people die more often than younger people, so an aging population has more deaths even if the disease has not become more dangerous. A standardized death rate removes this effect by counting deaths as if every year had the same age mix.'
                     }
                 },
                 {
@@ -85,11 +85,11 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Alex has Marfan syndrome, an inherited weakness of the connective tissue that can also affect the wall of the aorta. His aorta is shown here. It has widened in the thoracic part. That\'s why it is called a thoracic aortic aneurysm.'
+                    text: 'Alex has Marfan syndrome, an inherited weakness of the connective tissue that can also affect the aortic wall. His aorta has widened in the chest: a thoracic aortic aneurysm, a permanent bulge of the aorta. If the wall stretches too far, it can tear or burst.'
                 },
                 {
                     type: 'text',
-                    text: 'Every heartbeat sends blood through the aortic valve into the aortic root, the first, slightly wider part of the aorta. From there it rises, curves through the aortic arch, and flows down into the body. In Alex\'s aorta, the widened section, the aneurysm, sits where the arch turns downward.'
+                    text: 'With every heartbeat, blood flows from the heart into the aortic root, rises, curves through the aortic arch and flows down into the body. Alex\'s aneurysm sits where the arch turns downward.'
                 },
                 {
                     type: 'reference',
@@ -138,22 +138,22 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Before we look at the blood flow in Alex\'s aorta, it helps to see how blood moves through an aorta without widening or dissection. This reference aorta comes from a separate case, not from Alex: a person with Marfan syndrome, scanned before a dissection developed. It is not a healthy aorta, but its shape is close to the usual one. It shows where the blood travels on its way from the heart through the arch and down into the body.'
+                    text: 'To read the flow in Alex\'s aorta, first look at a reference aorta from another person with Marfan syndrome, scanned before a dissection. It is not perfectly healthy, but its shape is close to the usual one.'
                 },
                 {
                     type: 'text',
-                    text: 'In this aorta, blood moves as one orderly stream. This is called laminar flow. It is the baseline for the rest of Alex\'s story: later, the same view shows what his widened aorta does to this order.',
+                    text: 'Here, blood moves as one orderly stream from the heart through the arch and down into the body. This is called laminar flow, the baseline for Alex\'s aorta later on.',
                     infoPopup: {
                         title: 'laminar flow',
-                        text: 'In laminar flow, blood moves in layers that slide past each other, usually fastest in the middle of the vessel and slower near the wall, with hardly any swirling.'
+                        text: 'In laminar flow, blood moves in layers that slide past each other, fastest in the middle and slower near the wall, with hardly any swirling.'
                     }
                 },
                 {
                     type: 'text',
-                    text: 'Flow also matters for blood clots. Doctors use Virchow\'s triad to describe three conditions that make a clot more likely: slow or disturbed blood flow, a damaged vessel wall, and blood that clots more easily than usual. In the orderly flow of this aorta, blood keeps moving, so clots rarely form. Where the flow slows down or swirls, one of the three conditions is met. Whether a clot actually forms depends on the other two as well.',
+                    text: 'Flow also matters for blood clots. Virchow\'s triad names three conditions that make a clot more likely: slow or disturbed flow, a damaged vessel wall, and blood that clots easily. In orderly flow, clots rarely form; where flow slows down or swirls, the first condition is met.',
                     infoPopup: {
                         title: 'Virchow\'s triad',
-                        text: 'Virchow\'s triad names three conditions that favour a blood clot (thrombus): slow or disturbed blood flow, injury to the vessel wall, and blood that clots more easily than usual. Usually several of them act together. The triad carries the name of the pathologist Rudolf Virchow, although he did not set it out in this form himself.'
+                        text: 'Virchow\'s triad names three conditions that favour a blood clot: slow or disturbed flow, an injured vessel wall, and blood that clots easily. Usually several act together. It is named after the pathologist Rudolf Virchow.'
                     }
                 },
                 {
@@ -174,7 +174,7 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Alex feels well, and that is exactly what makes a thoracic aortic aneurysm difficult: it can stay quiet for a long time. Clinical sources describe most people as having no symptoms before a sudden serious event; one review gives roughly 95% without warning signs and about 5% with symptoms beforehand. For Alex, waiting for symptoms is therefore not an option.'
+                    text: 'Alex feels well, and that is what makes a thoracic aortic aneurysm hard to catch: about 95% of people have no warning signs before a sudden serious event. Waiting for symptoms is therefore not an option for Alex.'
                 },
                 {
                     type: 'symptomBars',
@@ -184,13 +184,13 @@ export const aneurysmStory = {
                             icon: 'block',
                             label: 'No symptoms',
                             value: 95,
-                            info: 'Without symptoms, an aneurysm is often found by chance, on a scan done for another reason, or through planned checks like Alex\'s.'
+                            info: 'Without symptoms, an aneurysm is often found by chance or, like Alex\'s, through planned checks.'
                         },
                         {
                             icon: 'sick',
                             label: 'Symptoms before acute event',
                             value: 5,
-                            info: 'If the widened vessel presses on nearby parts of the body, it may cause chest or back pain, a change in the voice, trouble swallowing, or shortness of breath.'
+                            info: 'If the widened vessel presses on nearby organs, it may cause chest or back pain, hoarseness, trouble swallowing or shortness of breath.'
                         }
                     ]
                 },
@@ -211,10 +211,10 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Because Alex has Marfan syndrome, doctors check his aorta regularly, even when he feels well. At each visit they measure the aortic root and ascending aorta and look at the aortic valve. Every result adds to Alex\'s history, and the change over time matters as much as any single measurement.',
+                    text: 'Because of his Marfan syndrome, Alex\'s aorta is checked regularly, even when he feels well. Each visit measures the aortic root and ascending aorta and checks the aortic valve; the change over time matters as much as any single value.',
                     infoPopup: {
                         title: 'aortic valve',
-                        text: 'The aortic valve acts like a one-way door. It sits between the heart’s main pumping chamber and the aorta, lets blood flow out into the aorta, and stops it from flowing back. Scans can show whether it is opening and closing normally.'
+                        text: 'The aortic valve is a one-way door between the heart\'s main pumping chamber and the aorta: it lets blood out and stops it from flowing back.'
                     }
                 },
                 {
@@ -223,17 +223,17 @@ export const aneurysmStory = {
                         {
                             icon: 'genetics_svg',
                             title: 'Marfan risk',
-                            info: 'Marfan syndrome affects fibrillin-1, a protein that gives connective tissue its strength. In the aorta, this makes the wall more likely to stretch, especially at the aortic root.'
+                            info: 'Marfan syndrome affects fibrillin-1, a protein that makes connective tissue strong, so the aortic wall stretches more easily, especially at the root.'
                         },
                         {
                             icon: 'event_available_svg',
                             title: 'Surveillance',
-                            info: 'For Marfan syndrome, guidelines recommend imaging at diagnosis and again about six months later to see how fast the aorta is growing, then at regular intervals, more often if it enlarges.'
+                            info: 'Guidelines recommend imaging at diagnosis, again after about six months, then at regular intervals, more often if the aorta grows.'
                         },
                         {
                             icon: 'radiology_aorta',
                             title: 'Imaging',
-                            info: 'Different imaging techniques are used. Some measure the aortic root and the aortic valve close to the heart, others show the whole aorta, including parts that are hard to reach.'
+                            info: 'Some techniques measure the aortic root and valve near the heart; others show the whole aorta.'
                         },
                         {
                             icon: 'compare_svg',
@@ -259,7 +259,7 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'To see Alex\'s whole aorta, the team uses a CT angiogram (CTA), a CT scan that shows the blood vessels. A contrast agent is injected into a vein in the arm while the scanner takes a rapid series of X-ray images. The contrast makes the blood inside the vessels stand out, so the team can trace the aorta, see its branches, and measure its diameter. The aorta is colored red here during image editing; it was not red in the original scan.'
+                    text: 'To see his whole aorta, Alex gets a CT angiogram (CTA): a contrast agent injected into an arm vein makes the blood vessels stand out on a fast series of X-ray images, so the team can trace the aorta and measure its diameter. The red color was added afterwards.'
                 },
                 {
                     type: 'image',
@@ -284,24 +284,24 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'In the aorta, shape and blood flow are tightly connected. Here, the simulated blood flow through Alex’s aorta appears next to the reference aorta from earlier. Watch for changes in speed and direction, especially where Alex\'s aorta widens or curves. The flow was not measured: it comes from a computer simulation (CFD) based on Alex\'s CTA scan.',
+                    text: 'Here, the simulated blood flow through Alex\'s aorta appears next to the reference aorta. Watch how speed and direction change where his aorta widens. The flow was not measured: a computer simulation (CFD) calculated it from Alex\'s CTA scan.',
                     // How the flow picture was made, per study version (js/modules/flowView.js).
                     infoPopup: {
                         title: 'simulated blood flow',
-                        text: 'This flow comes from a CFD simulation (computational fluid dynamics): a computer calculates it from the shape of Alex\'s aorta in the CTA scan. It is not measured flow, not blood recorded in Alex\'s body, and not a prediction of his individual outcome. Every simulation rests on assumptions; the vessel wall, for example, is usually treated as rigid.'
+                        text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Alex\'s aorta in the CTA scan. It is not measured, not blood recorded in his body, and not a prediction of his outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                     },
                     flowViews: {
                         particles: {
                             infoPopup: {
                                 title: 'simulated blood flow',
-                                text: 'This flow comes from a CFD simulation (computational fluid dynamics): a computer calculates it from the shape of Alex\'s aorta in the CTA scan. It is not measured flow, not blood recorded in Alex\'s body, and not a prediction of his individual outcome. Every simulation rests on assumptions; the vessel wall, for example, is usually treated as rigid.'
+                                text: 'CFD (computational fluid dynamics) calculates the flow from the shape of Alex\'s aorta in the CTA scan. It is not measured, not blood recorded in his body, and not a prediction of his outcome. Every simulation rests on assumptions; the vessel wall, for example, is treated as rigid.'
                             }
                         },
                         illustration: {
-                            text: 'In the aorta, shape and blood flow are tightly connected. Here, the animated drawing of the blood flow through Alex’s aorta appears next to the drawing of the reference aorta from earlier. Watch for changes in direction, especially where Alex\'s aorta widens or curves.',
+                            text: 'Here, the animated drawing of the blood flow through Alex\'s aorta appears next to the drawing of the reference aorta. Watch how the direction changes where his aorta widens.',
                             infoPopup: {
                                 title: 'animated drawing',
-                                text: 'This flow is drawn, not calculated or measured. It is not the result of a computer simulation, not blood recorded in Alex\'s body and not a prediction of his individual outcome.'
+                                text: 'This flow is drawn, not calculated or measured. It is not a computer simulation, not blood recorded in Alex\'s body and not a prediction of his outcome.'
                             }
                         }
                     }
@@ -362,7 +362,7 @@ export const aneurysmStory = {
                 },
                 {
                     type: 'text',
-                    text: 'The important point is not only where Alex\'s aorta is wide, but how the wider shape reorganizes the flow. Blood accelerates in the arch and can swirl in the enlargement, forming a vortex, unlike the orderly laminar flow of the reference aorta beside it. These patterns matter because Alex\'s aortic wall is exposed to this flow with every heartbeat.'
+                    text: 'The difference lies in the widened section: most blood still passes quickly through the middle, while slower blood at the edge of the bulge swirls in a vortex, unlike the orderly laminar flow of the reference aorta. Alex\'s weakened wall meets this flow with every heartbeat.'
                 },
                 // How the flow picture of each study version was made (js/modules/flowView.js).
                 {
@@ -371,18 +371,18 @@ export const aneurysmStory = {
                 },
                 {
                     type: 'text',
-                    text: 'It starts with the CTA scan from the diagnosis chapter. From its slices, a 3D model of the inside of Alex\'s aorta was built. For the CFD simulation (computational fluid dynamics), this space is divided into millions of tiny cells, the amount of blood that flows in and out is set, and a computer solves the equations of fluid motion in every cell over several heartbeats. The result is the speed and direction of the blood at every point and moment. Starting points are spread across the entrance of the aorta, and from each one this movement is followed step by step. The trail that a starting point leaves is a pathline: the route a tiny portion of blood would take.',
+                    text: 'The CTA scan was turned into a 3D model of the inside of Alex\'s aorta. For the CFD simulation, this space is divided into millions of tiny cells, and a computer calculates the speed and direction of the blood in each cell over several heartbeats. From starting points at the entrance of the aorta, this movement is followed step by step; each trail is a pathline, the route a tiny portion of blood would take.',
                     flowViews: {
-                        particles: { text: 'It starts with the CTA scan from the diagnosis chapter. From its slices, a 3D model of the inside of Alex\'s aorta was built. For the CFD simulation (computational fluid dynamics), this space is divided into millions of tiny cells, the amount of blood that flows in and out is set, and a computer solves the equations of fluid motion in every cell over several heartbeats. The result is the speed and direction of the blood at every point and moment. Virtual particles are released at the entrance of the aorta and carried along by this movement, frame by frame.' },
-                        illustration: { text: 'It starts with the CTA scan from the diagnosis chapter. From its slices, a 3D model of Alex\'s aorta was built, and the outline of the aorta was traced by hand from this model and then simplified: the shape and the widened section are kept, fine details of the vessel wall are left out. The reference aorta was drawn in the same way from its 3D model.' }
+                        particles: { text: 'The CTA scan was turned into a 3D model of the inside of Alex\'s aorta. For the CFD simulation, this space is divided into millions of tiny cells, and a computer calculates the speed and direction of the blood in each cell over several heartbeats. Virtual particles released at the entrance of the aorta are carried along by this movement, frame by frame.' },
+                        illustration: { text: 'The CTA scan was turned into a 3D model of Alex\'s aorta. Its outline was traced by hand and simplified: the shape and the widened section are kept, fine details of the wall are left out. The reference aorta was drawn the same way.' }
                     }
                 },
                 {
                     type: 'text',
-                    text: 'In the animation, the lines grow as the heartbeat goes on. All lines are red, in Alex\'s aorta and in the reference aorta; watch how they bend and circle in the widened section. You can turn both models. What you see stays a calculated picture, with the assumptions explained in the note on the simulated blood flow above.',
+                    text: 'The lines grow with the heartbeat. All lines are red; watch how they bend and circle in the widened section. You can turn both models. What you see is a calculated picture, not a measurement.',
                     flowViews: {
-                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd together, speed up or circle, the calculated flow does the same. All dots are red, in Alex\'s aorta and in the reference aorta; watch how they slow down and circle in the widened section. You can turn both models. What you see stays a calculated picture, with the assumptions explained in the note on the simulated blood flow above.' },
-                        illustration: { text: 'The arrows were drawn by hand on top of the drawings to show the main direction of the blood: up from the heart, into the branches, around the arch and down through the body. In Alex\'s widened section, one arrow loops to show a swirl and moves more slowly than the others. On the page, the arrows grow one after another from the heart downwards and then start again. Where they are placed, how long they are and how fast they move are design choices, not measurements.' }
+                        particles: { text: 'Each dot is a marker, not a blood cell: where the dots crowd, speed up or circle, the calculated flow does the same. All dots are red; watch how they slow down and circle in the widened section. You can turn both models. What you see is a calculated picture, not a measurement.' },
+                        illustration: { text: 'The arrows were drawn by hand to show the main direction of the blood: up from the heart, around the arch and down into the body. In the widened section, one slower arrow loops to show a swirl. Placement, length and speed of the arrows are design choices, not measurements.' }
                     }
                 }
             ]
@@ -395,7 +395,7 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'For Alex, treatment is not a fixed date but a decision that is revisited with every scan. As long as his aorta stays stable, careful watching is the treatment. If it grows faster, or reaches a size where the risk of a tear outweighs the risk of an operation, the team will recommend repair. No single number decides this: growth rate, body size, family history, valve findings, overall health, and the risks and benefits of surgery are weighed together.'
+                    text: 'For Alex, treatment is a decision revisited with every scan. While his aorta stays stable, careful watching is the treatment. If it grows faster, or reaches a size where the risk of a tear outweighs the risk of surgery, the team recommends repair. Growth, body size, family history, valve findings and overall health are weighed together.'
                 },
                 {
                     type: 'treatmentDecision',
@@ -407,19 +407,19 @@ export const aneurysmStory = {
                             icon: 'circle_circle',
                             label: 'Stable diameter and growth',
                             treatment: 'Continue monitoring',
-                            info: 'The follow-up interval is set for Alex individually. It becomes shorter as soon as a scan shows growth.'
+                            info: 'The follow-up interval is set individually and becomes shorter as soon as a scan shows growth.'
                         },
                         {
                             icon: 'expand',
                             label: 'Faster growth or added risk',
                             treatment: 'Appointment at an aortic center',
-                            info: 'An aortic center brings together surgeons, cardiologists, and imaging specialists experienced in inherited aortic disease. They confirm the measurements and discuss the options; a referral does not mean surgery is automatic.'
+                            info: 'Specialists experienced in inherited aortic disease confirm the measurements and discuss the options; a referral does not mean surgery is automatic.'
                         },
                         {
                             icon: 'surgical',
                             label: 'Point at which treatment is recommended',
                             treatment: 'Aortic repair',
-                            info: 'For Marfan syndrome, guidelines recommend surgery when the aortic root reaches 5.0 cm; it may be considered from 4.5 cm when specific high-risk features are present. These figures apply to the aortic root, not every part of the aorta. Surgeons then replace the enlarged root and sometimes the ascending aorta; in selected patients the natural aortic valve can be preserved, in others it is repaired or replaced.'
+                            info: 'For Marfan syndrome, guidelines recommend surgery when the aortic root reaches 5.0 cm, or from 4.5 cm with specific high-risk features. Surgeons replace the enlarged root and sometimes the ascending aorta; in selected patients the aortic valve can be preserved, in others it is repaired or replaced.'
                         }
                     ]
                 },
@@ -437,7 +437,7 @@ export const aneurysmStory = {
             elements: [
                 {
                     type: 'text',
-                    text: 'Alex cannot prevent Marfan syndrome itself, but he can reduce the stress on his aortic wall and make sure that dangerous changes do not go unnoticed. For him, prevention is not a single step but a set of habits that runs through his everyday life, his care, and his family.'
+                    text: 'Alex cannot prevent Marfan syndrome, but he can reduce the stress on his aortic wall and make sure that changes are found early.'
                 },
                 {
                     type: 'preventionTimeline',
@@ -456,7 +456,7 @@ export const aneurysmStory = {
                             eyebrow: 'In everyday life',
                             title: 'Movement',
                             icon: 'directions_walk',
-                            info: 'Walking is encouraged: regular, relaxed walks keep Alex fit without straining the aorta. What Alex avoids is heavy lifting, pressing, and sudden all-out effort, because they make blood pressure rise sharply.'
+                            info: 'Regular, relaxed walks keep Alex fit. He avoids heavy lifting, pressing and sudden all-out effort, because they make blood pressure rise sharply.'
                         },
                         {
                             eyebrow: 'Long term',
