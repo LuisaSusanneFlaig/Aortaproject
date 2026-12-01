@@ -4177,7 +4177,7 @@ body[data-story-version="dissection"] .element-modelPlaceholder {
 .text-box h2 { font-size: 3rem; }
 
 .text-box p,
-.text-box .info-text { font-size: 1.2rem; }
+.text-box .info-text { font-size: var(--body-text-size); }
 
 .text-box .info-heading,
 .stats-box strong,
@@ -4218,7 +4218,7 @@ body[data-story-version="dissection"] .element-modelPlaceholder {
     .text-box h2 { font-size: 2.35rem; }
 
     .text-box p,
-    .text-box .info-text { font-size: 1.1rem; }
+    .text-box .info-text { font-size: var(--body-text-size); }
 
     .text-box .story-pull-quote { font-size: 1.55rem; }
 }
@@ -4568,7 +4568,7 @@ body[data-story-version] .flow-research-section .flow-comparison-panel h3 {
     z-index: 2;
     margin: 0 0 10px;
     color: var(--color-text);
-    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    font-size: var(--figure-title-size);
 }
 
 body[data-story-version] .flow-research-section .flow-comparison-panel .model-placeholder-stage {
@@ -4606,7 +4606,7 @@ body[data-story-version] .flow-research-section .flow-healthy-illustration video
     }
 
     body[data-story-version] .flow-research-section .flow-comparison-panel h3 {
-        font-size: 0.85rem;
+        font-size: var(--figure-title-size);
     }
 }
 
@@ -4679,6 +4679,13 @@ body[data-story-version="aneurysm"] .alex-flow-section .text-box {
         min-height: 0 !important;
         height: auto !important;
         margin-inline: 0;
+    }
+
+    /* The box inside is 100vw wide and brings its own 16px padding; the
+       section's own side padding (from the general step rules) pushed it
+       past the right edge, so the page scrolled sideways. */
+    body[data-story-version] #story .flow-research-section {
+        padding-inline: 0 !important;
     }
 
     body[data-story-version] .flow-research-section .text-box,

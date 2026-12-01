@@ -74,15 +74,20 @@
     position: absolute;
     top: 0;
     left: 29px;
-    padding: 3px 8px;
+    padding: 4px 9px;
     border: 1px solid color-mix(in srgb, var(--color-text) 18%, transparent);
     border-radius: 4px;
     background: color-mix(in srgb, var(--color-bg) 86%, transparent);
     color: var(--color-text);
-    font-size: 0.76rem;
+    font-size: var(--figure-label-size);
     font-weight: 600;
-    line-height: 1.2;
-    white-space: nowrap;
+    line-height: 1.25;
+    /* Long labels wrap instead of leaving the narrow comparison panels;
+       ModelLabels.js measures the wrapped box. */
+    width: max-content;
+    max-width: 9.5em;
+    white-space: normal;
+    text-align: left;
     /* --label-shift moves the text off a neighbouring label (ModelLabels.js layoutLabels).
        `translate`/`rotate` rather than `transform`, which the scroll theme
        resets inside story steps. */
@@ -117,14 +122,14 @@
 @media (max-width: 700px) {
     .model-label-dot {
         display: grid;
-        top: -10px;
-        left: -10px;
-        width: 20px;
-        height: 20px;
+        top: -12px;
+        left: -12px;
+        width: 24px;
+        height: 24px;
         place-items: center;
         border-width: 1px;
         color: #fff;
-        font-size: 0.68rem;
+        font-size: 0.8rem;
         font-weight: 700;
         line-height: 1;
     }
@@ -139,14 +144,16 @@
         display: flex;
         flex-wrap: wrap;
         gap: 6px 16px;
+        box-sizing: border-box;
         width: auto;
+        max-width: 100%;
         height: auto;
         margin: 0;
         padding: 0;
         overflow: visible;
         clip-path: none;
-        color: color-mix(in srgb, var(--color-text) 78%, transparent);
-        font-size: 0.78rem;
+        color: color-mix(in srgb, var(--color-text) 88%, transparent);
+        font-size: var(--figure-label-size);
         list-style: none;
         white-space: normal;
     }
@@ -160,17 +167,20 @@
         display: inline-flex;
         align-items: center;
         gap: 6px;
+        max-width: 100%;
+        text-align: left;
     }
 
     .model-label-key-number {
         display: grid;
-        width: 18px;
-        height: 18px;
+        width: 22px;
+        height: 22px;
+        flex: none;
         place-items: center;
         border-radius: 50%;
         background: var(--color-accent);
         color: #fff;
-        font-size: 0.66rem;
+        font-size: 0.78rem;
         font-weight: 700;
     }
 }

@@ -538,7 +538,7 @@ body[data-story-version] .flow-illustration-panel :is(video, img) {
 body[data-story-version] .flow-illustration-panel h3 {
     margin: 0 0 10px;
     color: var(--color-text);
-    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    font-size: var(--figure-title-size);
 }
 
 body[data-story-version] .flow-illustration :is(img, video) {
