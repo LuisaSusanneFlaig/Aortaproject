@@ -1,0 +1,69 @@
+/* AI labels after AITS (ai-label.science), js/components/aiLabel.js.
+   Two boxes as the standard prescribes: "[AI]" on black, the codes on grey.
+   Shown openly in every study condition alike. */
+.aits-badge {
+    display: inline-flex;
+    flex: none;
+    /* Outline so the black box stays visible on the dark theme. */
+    border: 1px solid #8a8a8a;
+    border-radius: 3px;
+    overflow: hidden;
+    font-family: Inter, system-ui, sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.aits-badge > span {
+    padding: 4px 6px;
+}
+
+.aits-badge-ai {
+    background: #000;
+    color: #fff;
+}
+
+.aits-badge-code {
+    background: #d9d9d9;
+    color: #000;
+}
+
+/* The dashboard's light theme sets every span to black with !important
+   (css/dashboard.css); the badge keeps its own colors. */
+.dashboard-page .aits-badge .aits-badge-ai {
+    color: #fff !important;
+}
+
+.dashboard-page .aits-badge .aits-badge-code {
+    color: #000 !important;
+}
+
+/* Badge and text line, e.g. under the first chapter title of a story. */
+.ai-label {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+    margin: 14px 0 0;
+    color: color-mix(in srgb, var(--color-text) 78%, transparent);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* The flat story theme hides pseudo elements and recolors spans; the badge
+   keeps its own colors. */
+:root body[data-story-version] #story .aits-badge-ai {
+    background: #000;
+    color: #fff;
+}
+
+:root body[data-story-version] #story .aits-badge-code {
+    background: #d9d9d9;
+    color: #000;
+}
+
+:root body[data-story-version] #story .ai-label-text {
+    color: color-mix(in srgb, var(--color-text) 78%, transparent);
+}

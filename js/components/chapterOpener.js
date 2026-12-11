@@ -23,7 +23,8 @@ function renderChapterArt(sectionId) {
         </svg>`;
 }
 
-export function renderChapterOpener(chapter, sectionId) {
+// extra: markup below the title (the story's AI label in the first chapter).
+export function renderChapterOpener(chapter, sectionId, extra = '') {
     if (!chapter || !sectionId) return '';
     const number = String(chapter.index + 1).padStart(2, '0');
     return `
@@ -33,6 +34,7 @@ export function renderChapterOpener(chapter, sectionId) {
                 <span class="chapter-opener-eyebrow">Chapter ${number}</span>
                 <h2 class="chapter-opener-title" id="chapter-${sectionId}-title">${chapter.label}</h2>
                 <span class="chapter-opener-rule" aria-hidden="true"></span>
+                ${extra}
             </div>
         </header>
     `;

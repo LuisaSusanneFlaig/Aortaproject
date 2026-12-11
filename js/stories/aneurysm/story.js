@@ -29,6 +29,11 @@ const alexFlowIllustrationLabels = alexIllustrationLabels.filter((label) => alex
 export const aneurysmStory = {
 
     title: 'Aortic Aneurysm',
+    // AITS label (ai-label.science), the same in every study condition.
+    aiLabel: {
+        codes: ['TXT-G'],
+        text: 'AI-generated text, editorially reviewed by a cardiologist under AITS'
+    },
     nav: [
         { href: '#definition-statistics', label: 'Definition' },
         { href: '#anatomie', label: 'Anatomy' },

@@ -1,6 +1,7 @@
 import { storyVersions } from './storyContent.js';
 import { renderBasicElement } from '../components/basicElements.js';
 import { renderChapterOpener } from '../components/chapterOpener.js';
+import { renderAiLabel } from '../components/aiLabel.js';
 import {
     renderAneurysmBurden,
     renderAneurysmGrowth,
@@ -225,7 +226,9 @@ function renderVisualFallback(section, sectionIndex) {
     `;
 }
 
-function renderSections(sections = [], navItems = []) {
+// aiLabel: the story's AITS label, shown under the first chapter title so it
+// comes before the body text (js/components/aiLabel.js).
+function renderSections(sections = [], navItems = [], aiLabel = null) {
     const chapters = new Map(
         navItems
             .map((item, index) => item.href?.startsWith('#')
@@ -260,7 +263,7 @@ function renderSections(sections = [], navItems = []) {
         ].filter(Boolean).join(' ');
 
         return `
-            ${chapter ? renderChapterOpener(chapter, section.id || `s${index + 1}`) : ''}
+            ${chapter ? renderChapterOpener(chapter, section.id || `s${index + 1}`, chapter.index === 0 ? renderAiLabel(aiLabel) : '') : ''}
             <section class="step${layoutClass}${customClass}${chapterClass}" id="${section.id || `s${index + 1}`}" data-section-index="${index}" data-scroll-mode="${scrollMode}"${section.studyMetric ? ` data-study-metric="${section.studyMetric}"` : ''}>
                 <div class="text-box story-split-shell${presentationClass}" style="${customStyle}">
                     <aside class="story-visual-column" aria-label="Visual for ${section.title}">
@@ -290,7 +293,7 @@ export function renderStoryPage(providedConfig = null, providedVersion = null) {
     const pageTitle = document.querySelector('[data-story-title]');
 
     if (story) {
-        story.innerHTML = renderSections(config.sections, config.nav);
+        story.innerHTML = renderSections(config.sections, config.nav, config.aiLabel);
     }
     if (pageTitle) pageTitle.textContent = config.title;
     
