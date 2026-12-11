@@ -45,6 +45,11 @@ const miriamFlowIllustrationLabels = miriamIllustrationLabels
 export const dissectionStory = {
 
     title: 'Aortic Dissection',
+    // AITS label (ai-label.science), the same in every study condition.
+    aiLabel: {
+        codes: ['TXT-G'],
+        text: 'AI-generated text, editorially reviewed by a cardiologist under AITS'
+    },
     nav: [
         { href: '#definition-statistics', label: 'Definition' },
         { href: '#s2', label: 'Anatomy' },

@@ -122,6 +122,8 @@ The "Continue to the questions" button at the end of a story appears once every 
 
 Affordance rule (`css/components/affordance.css`, loaded last): red marks what can be clicked, and only that. Info terms in the body text are red with a dotted underline and a small "+" badge; image hotspots are filled red "+" markers with a white ring (no animation, like every other button) and a "Click the + marker for details" label on the image; values and labels inside charts and visuals that cannot be clicked use the text color.
 
+AI labels (AITS, ai-label.science): `js/components/aiLabel.js` and `css/components/ai-label.css`. Each story file has an `aiLabel` (`TXT-G`, AI-generated text reviewed by a cardiologist), shown under the first chapter title before any body text. The footer of every page carries the combined line `TXT-G · IMG-G · COD-G` (stories, portraits, website code); the portraits' alt texts say they are AI-generated. The labels are identical in every study condition.
+
 ## Current data sources
 
 - Alex aneurysm case: VMR `0021_H_AO_MFS`, case `0129_0000`.
